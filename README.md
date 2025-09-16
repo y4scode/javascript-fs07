@@ -1,2 +1,2 @@
 # javascript-fs07
-Porposta de aula sobre JavaScript
+Proposta de aula sobre JavaScript
